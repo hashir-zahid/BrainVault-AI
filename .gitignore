@@ -1,0 +1,52 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js / build output
+/.next/
+/out/
+/build
+next-env.d.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing and coverage
+/coverage
+
+# Environment variables and secrets
+.env*
+!.env.example
+*.pem
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Caches
+.cache/
+.eslintcache
+
+# Deployment
+.vercel/
+
+# Optional: uncomment to keep local sample documents and query notes out of the repo
+# /test-docs/
+# /query.txt
