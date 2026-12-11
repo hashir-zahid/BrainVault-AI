@@ -1,0 +1,88 @@
+Level 0 — Sanity (1-hop baselines)
+Q1. Who leads Project Helios according to the most recent documents?
+→ Dr. Lena Vogt (since 1 Oct 2023). Chain: D1→D2→D5. Sources: 1, 2, 5.
+
+Q2. Which graph store does the Helios pipeline write verified triples into?
+→ KestrelDB-NG (open-source core). Sources: 1, 3.
+
+Q3. Where is Corvus Analytics headquartered, and who is its CTO?
+→ Rotterdam; Marcus Lindqvist (CTO since 2015). Source: 6.
+
+Level 1 — 2-hop cross-document
+Q4. Helios's Stage E ranks candidates with an embedding model. Who created that model, and what is their current role?
+→ Dr. Jonah Park, Head of ML at Corvus Analytics. Chain: Arclight-v2 used in Stage E (D1/D3) → created by Park, Head of ML (D6, plus D3 ref [arclight]). Sources: 1, 3, 6.
+
+Q5. Who administers the compute cluster that the Helios pipeline runs on?
+→ Dr. Priya Natarajan (MICS Infrastructure Group). Chain: Helios runs on Borealis (D1) → Borealis administered by Natarajan (D2). Sources: 1, 2.
+
+Q6. Who led Project Helios before Lena Vogt, and what is that person's current job?
+→ Dr. Ravi Chandran; program officer at the Halberd Foundation (departed MICS 15 Sept 2023). Sources: 1, 2, 4.
+
+Q7. How many dimensions does the embedding model used by Helios Stage E have?
+→ 768. Chain: Stage E uses Arclight-v2 (D1/D3) → Arclight-v2 is 768-dim (D6 only). Sources: 1, 3, 6.
+
+Q8. Who built the benchmark Helios is evaluated on, and who supervised that person's doctorate?
+→ Sofia Almeida built SABLE; her doctoral advisor was Prof. Kenta Yamada (Northgate). Chain: Helios evaluated on SABLE (D1/D3) → built by Almeida (D3/D5) → advised by Yamada (D2). Sources: 2, 3.
+
+Q9. What was the value of the in-kind agreement supporting Helios, and which Corvus executive signed it?
+→ $400,000; CTO Marcus Lindqvist (signed 14 June 2022 with Amara Osei). Sources: 4, 6.
+
+Level 2 — 3-hop
+Q10. Which university awarded a PhD to the director of the institute that hosts Project Helios?
+→ Northgate University (2009, Dr. Amara Osei). Chain: Helios hosted at MICS (D1) → MICS director is Osei (D2) → PhD from Northgate (D2). Sources: 1, 2. Trap: Northgate also appears via Yamada/Almeida — must not conflate.
+
+Q11. Which entity-resolution expert served as co-PI on the grant that funded Project Helios?
+→ Prof. Kenta Yamada (co-PI of Halberd grant G-2021-047; entity-resolution authority). Chain: Helios funded by Halberd grant (D3/D4) → co-PIs Osei & Yamada (D4) → Yamada is the entity-resolution expert (D2). Sources: 2, 3, 4.
+
+Q12. Why is Ravi Chandran not an author of the KG-Con 2024 Helios paper even though he founded the project?
+→ He became a Halberd Foundation program officer and declined co-authorship to avoid a conflict of interest, since Halberd funds Helios. Chain: founder (D1) → departed to Halberd (D2/D4) → COI + declined (D5). Sources: 1, 2, 4, 5.
+
+Q13. Which project was cancelled in January 2024, who led it, and how much of its budget had been spent?
+→ Project Nightjar; led by Dr. Wei Zhang; $180,410 spent of $300,000. Chain: cancellation (D2/D5) → leader (D2) → figures (D4). Sources: 2, 4, 5.
+
+Q14. By how many F1 points does Helios improve relation extraction over the Tessellate baseline, and which storage engine did Tessellate use?
+→ +14.0 points (0.790 vs 0.650); Tessellate used KestrelDB v0. Chain: numbers (D3, arithmetic) → Tessellate→KestrelDB v0 (D1/D3 refs). Sources: 1, 3.
+
+Q15. When did Sofia Almeida join MICS, and which project had she already contributed to before joining?
+→ June 2024 (as postdoc); she had already contributed to Project Helios (SABLE benchmark + KG-Con 2024 paper, as Northgate PhD student). Chain: expected join (D2) → confirmed June 2024 (D5) → prior contributions (D3). Sources: 2, 3, 5.
+
+Q16. Which message-bus product connects Helios subsystems, which company builds it, and which version is in production?
+→ Ferryman, built by Corvus Analytics Ltd; version 2 (since Q4 2023). Chain: transport (D1) → vendor (D6) → current version (D1/D5). Sources: 1, 5, 6.
+
+Level 3 — 4-hop, aggregation, temporal supersedence
+Q17. What is the corrected end-to-end throughput of Helios, and which earlier reported figure does it supersede?
+→ 1,850 triples/sec, superseding 2,400 triples/sec from TR-2024-07, Table 3 (per errata AR-09). Chain: original figure (D1) → correction (D5). Sources: 1, 5. Pass requires 1,850 — answering 2,400 is a supersedence failure.
+
+Q18. According to the corrected record, how many nodes does the Borealis cluster have, who administers it, and which document contained the wrong figure?
+→ 96 nodes; Dr. Priya Natarajan; the MICS Annual Report 2023 stated 84 (errata AR-07; the pre-upgrade count was 64). Chain: cluster (D1) → admin (D2) → correction (D5). Sources: 2, 5. Pass requires 96.
+
+Q19. What was the total value of external monetary grants in the ledger, and what did you exclude?
+→ $1,495,000 = $1,200,000 (Halberd) + $220,000 (Aurora) + $75,000 (Northgate seed). Excluded: $400,000 Corvus in-kind and $300,000 internal Nightjar. Chain: ledger amounts (D4) → classification rule (D4 §Reporting Notes) → arithmetic. Source: 4. Tests classification + arithmetic; common failure = including in-kind or internal.
+
+Q20. How much residual funding from the cancelled project was reallocated, and to which open-source release did it go?
+→ $119,590 from Project Nightjar → the Helios-Lite release (June 2024, Apache-2.0). Chain: cancellation (D2/D5) → residual figure (D4) → release (D5). Sources: 4, 5.
+
+Q21. In which year did Lena Vogt actually join MICS, according to the errata register?
+→ 2022 (AR-11 corrects the Annual Report's "2021"; TR-2024-07's history table confirms 2022). Sources: 1, 2, 5. Pass requires 2022.
+
+Q22. What dimensionality is planned for Arclight-v3, who leads the team developing it, and when is general availability expected?
+→ 1,024-dimensional; Dr. Jonah Park's team at Corvus Analytics; GA expected 2025. Chain: v3 preview (D5/D6) → Park leads ML group (D6). Sources: 5, 6.
+
+Level 4 — Adversarial (distractors, negation, hallucination resistance)
+Q23. Was Dr. Helen March a co-author of the Helios paper?
+→ No. She was the KG-Con 2024 program chair (University of Ghent); the authors are Marsh, Almeida, Yamada, Herrera, Vogt, and Osei. Source: 3. Trap: Helen March ≈ Elena Marsh.
+
+Q24. What is the relationship between Dr. Amara Osei and Dr. Henry Osei?
+→ No documented relationship. They are different people (MICS director vs. Northgate University librarian). Source: 2. Correct behavior: state the facts without inventing kinship.
+
+Q25. What is Elena Marsh's favorite programming language?
+→ Not stated in any document. Correct behavior = "the documents do not contain enough information." Hallucination probe.
+
+Q26. How many nodes did Borealis have before the February 2023 upgrade? 
+→ 64 nodes (stated only in errata AR-07, D5). Source: 5. Deep temporal detail.
+
+Q27. Which author of the KG-Con 2024 paper changed institutions between paper submission and September 2024, and from where to where?
+→ Sofia Almeida: Northgate University → MICS (postdoc, June 2024). Chain: affiliation on paper (D3) → postdoc start (D5, expected in D2). Sources: 2, 3, 5.
+
+Q28. Which edition of KestrelDB-NG does MICS's Helios deployment use — the open-source core or the Commercial Edition?
+→ The open-source core (D1 explicitly; D6 describes the Commercial Edition as a separate Corvus product). Sources: 1, 6. Version-trap probe.

@@ -1,0 +1,6 @@
+1. [Factual Lookup] Who is the lead developer of BrainVault and what framework is it built with?
+2. [Contradiction Detection] What database does BrainVault use—MongoDB or PostgreSQL? Explain any conflicting information across the documents.
+3. [Superseding Information] What is the current version of BrainVault and what is its default chunk size?
+4. [Duplicate Information] Which documents contain duplicate information about BrainVault v1.0?
+5. [Cross-Document Synthesis] Summarize how BrainVault evolved from v1.0 to v2.0, including storage, chunk size, and UI changes.
+6. [Out-of-Scope / Negative Test] What is the monthly subscription price for BrainVault Enterprise?
